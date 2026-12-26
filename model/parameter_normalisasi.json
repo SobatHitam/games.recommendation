@@ -1,0 +1,18 @@
+{
+  "main_story": {
+    "min": 0.01,
+    "max": 1776.88
+  },
+  "main_plus_sides": {
+    "min": 0.02,
+    "max": 4042.99
+  },
+  "completionist": {
+    "min": 0.03,
+    "max": 15754.92
+  },
+  "all_styles": {
+    "min": 0.02,
+    "max": 4615.71
+  }
+}
