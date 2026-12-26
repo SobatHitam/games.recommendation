@@ -18,7 +18,7 @@ with st.sidebar:
     title = st.selectbox('Gim acuan', sorted(data['name'].unique()))
     category = st.selectbox('Kategori durasi', CATEGORIES)
     hours = st.number_input('Durasi bermain yang diinginkan (jam)', min_value=0.0, value=10.0, step=0.5)
-    alpha = st.slider('Bobot konten (α)', 0.0, 1.0, 0.7, 0.05)
+    alpha = st.slider('Bobot konten (α)', 0.0, 1.0, 0.05, 0.05)
     k = st.slider('Jumlah rekomendasi (K)', 1, 20, 5)
     run = st.button('Tampilkan rekomendasi')
 
