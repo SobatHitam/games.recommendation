@@ -20,5 +20,5 @@ streamlit run app.py
 | `preprocessing.py` | Preprocessing dataset mentah (`python preprocessing.py hltb_dataset.csv.gz out_dir`) |
 | `model/` | Dataset bersih, matriks TF-IDF, dan parameter normalisasi |
 
-## Deploy (Streamlit Community Cloud)
-Buka https://share.streamlit.io, pilih repositori ini, branch `main`, dan berkas utama `app.py`.
+## Aplikasi yang telah di deploy
+Buka https://gamesrecommendation.streamlit.app/.
